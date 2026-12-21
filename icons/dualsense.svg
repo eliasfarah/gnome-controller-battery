@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
 <defs>
- <linearGradient id="shell" x1=".12" y1="0" x2=".78" y2="1"><stop stop-color="#fff"/><stop offset=".38" stop-color="#edf0f5"/><stop offset=".78" stop-color="#d9dde6"/><stop offset="1" stop-color="#aeb8c5"/></linearGradient>
- <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#434b58"/><stop offset=".32" stop-color="#252c37"/><stop offset="1" stop-color="#11151c"/></linearGradient>
- <linearGradient id="pad" x1=".15" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#eff1f6"/><stop offset="1" stop-color="#cdd3df"/></linearGradient>
+ <linearGradient id="shell" x1=".12" y1="0" x2=".78" y2="1"><stop stop-color="#505760"/><stop offset=".38" stop-color="#292e35"/><stop offset=".78" stop-color="#171b21"/><stop offset="1" stop-color="#090c10"/></linearGradient>
+ <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#242a32"/><stop offset=".32" stop-color="#151a21"/><stop offset="1" stop-color="#080b10"/></linearGradient>
+ <linearGradient id="pad" x1=".15" y1="0" x2=".8" y2="1"><stop stop-color="#343a42"/><stop offset=".6" stop-color="#20252c"/><stop offset="1" stop-color="#11151b"/></linearGradient>
  <radialGradient id="stick"><stop stop-color="#343c48"/><stop offset=".72" stop-color="#1e252e"/><stop offset=".85" stop-color="#4c5662"/><stop offset="1" stop-color="#0d1219"/></radialGradient>
- <radialGradient id="button"><stop stop-color="#f9fbff"/><stop offset=".7" stop-color="#e6eaf1"/><stop offset="1" stop-color="#bec7d2"/></radialGradient>
+ <radialGradient id="button"><stop stop-color="#555d67"/><stop offset=".7" stop-color="#333a44"/><stop offset="1" stop-color="#171c23"/></radialGradient>
 </defs>
 <!-- Rear shoulder buttons -->
 <path d="M17 31c2-4 8-6 15-5l4 1 1 7-21 4Zm74 3 1-7 4-1c7-1 13 1 15 5l1 7Z" fill="#202630" stroke="#090c11" stroke-width="1.2"/>
 <path d="M19 32c5-3 10-3 15-3m60 0c5 0 10 0 15 3" fill="none" stroke="#798290" opacity=".5"/>
 <!-- White shell and inset black center -->
-<path d="M20 33c5-2 10-3 16-2 5-2 14-3 28-3s23 1 28 3c6-1 11 0 16 2 7 11 12 25 14 39 2 12 2 25-1 33-2 6-6 9-10 9-5 0-8-4-11-11L88 79c-2-4-5-6-9-6H49c-4 0-7 2-9 6l-12 24c-3 7-6 11-11 11-4 0-8-3-10-9-3-8-3-21-1-33 2-14 7-28 14-39Z" fill="url(#shell)" stroke="#98a4b4" stroke-width="1"/>
+<path d="M20 33c5-2 10-3 16-2 5-2 14-3 28-3s23 1 28 3c6-1 11 0 16 2 7 11 12 25 14 39 2 12 2 25-1 33-2 6-6 9-10 9-5 0-8-4-11-11L88 79c-2-4-5-6-9-6H49c-4 0-7 2-9 6l-12 24c-3 7-6 11-11 11-4 0-8-3-10-9-3-8-3-21-1-33 2-14 7-28 14-39Z" fill="url(#shell)" stroke="#a5afb9" stroke-width="1.2"/>
 <path d="M36 32c2 4 4 11 6 17 1 5 0 9-3 13-4 5-7 10-10 16l-14 34c2 2 5 3 8 2 3-1 5-4 7-9l12-25c2-4 5-6 9-6h26c4 0 7 2 9 6l12 25c2 5 4 8 7 9 3 1 6 0 8-2L99 78c-3-6-6-11-10-16-3-4-4-8-3-13 2-6 4-13 6-17-8-3-16-4-28-4s-20 1-28 4Z" fill="url(#plate)"/>
 <!-- Light bars border the pale touch surface. -->
 <path d="M38 33c2 4 3 10 5 17 1 4 4 7 9 7h24c5 0 8-3 9-7 2-7 3-13 5-17" fill="none" stroke="#238bff" stroke-width="2.5"/>
 <path d="M39 32c5-3 14-4 25-4s20 1 25 4l-4 18c-.8 4-4 6-9 6H52c-5 0-8.2-2-9-6Z" fill="url(#pad)" stroke="#9ba8ba" stroke-width=".7"/>
-<path d="M42 32c6-2 14-3 22-3s16 1 22 3" fill="none" stroke="#fff" opacity=".8"/>
+<path d="M42 32c6-2 14-3 22-3s16 1 22 3" fill="none" stroke="#87919c" opacity=".8"/>
 <!-- Translucent separate directional buttons -->
 <g fill="url(#button)" stroke="#a6b0be" stroke-width=".8"><path d="M28 41q0-2 2-2h3q2 0 2 2v4l-3.5 3-3.5-3Z"/><path d="M28 57q0 2 2 2h3q2 0 2-2v-4l-3.5-3-3.5 3Z"/><path d="M23 46q-2 0-2 2v3q0 2 2 2h4l3-3.5-3-3.5Z"/><path d="M40 46q2 0 2 2v3q0 2-2 2h-4l-3-3.5 3-3.5Z"/></g>
 <!-- Face buttons with the neutral grey symbols on the white model. -->
 <g fill="url(#button)" stroke="#9ca8b7" stroke-width=".7"><circle cx="97" cy="41" r="4.1"/><circle cx="105" cy="49" r="4.1"/><circle cx="89" cy="49" r="4.1"/><circle cx="97" cy="57" r="4.1"/></g>
-<g fill="none" stroke="#929eab" stroke-width=".9"><path d="m97 38.7-2 3.4h4Z"/><circle cx="105" cy="49" r="1.9"/><path d="M87.3 47.3h3.4v3.4h-3.4zM95.3 55.3l3.4 3.4m0-3.4-3.4 3.4"/></g>
+<g fill="none" stroke="#c0c8d0" stroke-width=".9"><path d="m97 38.7-2 3.4h4Z"/><circle cx="105" cy="49" r="1.9"/><path d="M87.3 47.3h3.4v3.4h-3.4zM95.3 55.3l3.4 3.4m0-3.4-3.4 3.4"/></g>
 <!-- Symmetric thumbsticks, with recessed wells and raised rims. -->
 <g fill="#11161d" stroke="#626d7b" stroke-width=".7"><circle cx="48" cy="68" r="8.7"/><circle cx="80" cy="68" r="8.7"/></g>
 <g fill="url(#stick)" stroke="#151b22" stroke-width=".7"><circle cx="48" cy="68" r="7.3"/><circle cx="80" cy="68" r="7.3"/></g>
