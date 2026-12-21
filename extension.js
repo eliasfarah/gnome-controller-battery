@@ -32,7 +32,7 @@ function controllerKind(name, modalias = '') {
     if (/switch.*pro|pro controller|nintendo.*controller/.test(n))
         return 'switch';
     if (/8bitdo|8-bitdo/.test(n))
-        return '8bitdo';
+        return 'ultimate2';
     return 'generic';
 }
 
