@@ -210,7 +210,17 @@ export default class ControllerBattery extends Extension {
         }
         const name = value(proxy, 'Model', '') || value(proxy, 'NativePath', '') || 'Controle';
         const kind = controllerKind(`${name} ${value(proxy, 'NativePath', '')}`, this._bluetoothModels.get(serial) || '');
-        entry.icon.gicon = new Gio.FileIcon({file: this.dir.get_child('icons').get_child(`${kind}.svg`)});
+        if (entry.iconKind !== kind) {
+            const icon = new St.Icon({
+                style_class: 'controller-battery-controller',
+                icon_size: 24,
+                gicon: new Gio.FileIcon({file: this.dir.get_child('icons').get_child(`${kind}.svg`)}),
+            });
+            entry.icon.destroy();
+            entry.icon = icon;
+            entry.iconKind = kind;
+            entry.actor.insert_child_at_index(icon, 0);
+        }
         const {label, amount} = batteryDescription(proxy);
         const state = value(proxy, 'State', 0);
         entry.driverCharging = this._driverCharging(proxy);
