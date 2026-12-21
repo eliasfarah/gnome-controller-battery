@@ -31,6 +31,8 @@ function controllerKind(name, modalias = '') {
         return 'xbox';
     if (/switch.*pro|pro controller|nintendo.*controller/.test(n))
         return 'switch';
+    if (/8bitdo|8-bitdo/.test(n))
+        return '8bitdo';
     return 'generic';
 }
 
